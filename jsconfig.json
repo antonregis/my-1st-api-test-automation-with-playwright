@@ -1,0 +1,6 @@
+// disable TS (typescript) checking project-wide as this project is javascript
+{
+  "compilerOptions": {
+    "checkJs": false
+  }
+}
